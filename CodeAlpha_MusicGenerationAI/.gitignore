@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+*.egg-info/
+.streamlit/
+checkpoints/*.pt
+outputs/generated_samples/gen_*.mid
+outputs/audio/gen_*.wav
+outputs/piano_rolls/gen_*.png
+.env
+.vscode/
+CodeAlpha_MusicGenerationAI.zip
